@@ -20,6 +20,7 @@
 ## App Home
 
 - [x] Seed app with dummy data
+- [x] Limit dummy data seeding to debug builds
 - [x] Render Home focus status cycle
 - [x] Refine Home focus-cycle progress states
 - [x] Render Home form cards

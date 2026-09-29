@@ -11,7 +11,9 @@ import SwiftUI
                 for: Workout.self,
                 PerformedSet.self
             )
+#if DEBUG
             try DummyDataSeeder.seedIfNeeded(into: modelContainer)
+#endif
             self.modelContainer = modelContainer
         } catch {
             fatalError("Unable to configure the model container: \(error)")
