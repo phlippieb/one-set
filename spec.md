@@ -58,7 +58,7 @@ Where possible, displayed fields are live-computed from the current persisted st
 
 #### Date display
 
-All dates shown in the app use the device's local calendar and time zone. Apply these rules in order:
+All dates shown in the app use the Gregorian calendar with the device's current locale and time zone. Apply these rules in order:
 
 - Today's date: "Today"
 - The previous calendar day: "Yesterday"
@@ -79,7 +79,6 @@ Weekday and month names use the device locale.
     - Each previous day without a logged entry is filled gray
     - Today is outlined with the tint color when unlogged, or filled with the tint color and marked with a checkmark when logged
     - Upcoming days are empty and outlined gray
-  - Next focus cycle name + start date
 - Cards for each form
   - Form name
   - If this form has never been logged (unskipped): "No workouts yet"
