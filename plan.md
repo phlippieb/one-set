@@ -7,6 +7,7 @@
 - [x] Add repo on github
 - [x] Create blank Xcode project
 - [x] Fix app target to only iOS
+- [x] Add an App Store-valid app icon
 
 ## Models
 
